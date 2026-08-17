@@ -1,0 +1,18 @@
+[package]
+name = "gnome-rusty-starter-opposing-sidebars"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Rust + GTK4 + libadwaita starter with opposing sidebars for GNOME applications"
+
+[lib]
+name = "gnome_rusty_starter_opposing_sidebars"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gnome-rusty-starter-opposing-sidebars"
+path = "src/main.rs"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9.2", features = ["v1_7"] }
+gtk = { package = "gtk4", version = "0.11.4", features = ["gnome_50"] }
