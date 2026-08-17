@@ -1,0 +1,81 @@
+# Gnome Rusty Starter Opposing Sidebars translations.
+# Copyright (C) 2026 Christiaan Bruinsma
+# This file is distributed under the GPL-3.0-or-later license.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-rusty-starter-opposing-sidebars 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-17 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/application.rs:46
+msgid "Rust + GTK4 + libadwaita starter with opposing sidebars for GNOME applications."
+msgstr ""
+
+#: src/window.rs:22
+msgid "Screen One"
+msgstr ""
+
+#: src/window.rs:23
+msgid "Select an item in Screen One to inspect its details."
+msgstr ""
+
+#: src/window.rs:26
+msgid "Screen Two"
+msgstr ""
+
+#: src/window.rs:27
+msgid "Select an item in Screen Two to inspect its details."
+msgstr ""
+
+#: src/window.rs:30
+msgid "Screen Three"
+msgstr ""
+
+#: src/window.rs:31
+msgid "Select an item in Screen Three to inspect its details."
+msgstr ""
+
+#: src/window.rs:42
+msgid "Gnome Rusty Starter"
+msgstr ""
+
+#: src/window.rs:53
+msgid "Toggle Left Sidebar"
+msgstr ""
+
+#: src/window.rs:67
+msgid "Toggle Inspector"
+msgstr ""
+
+#: src/window.rs:73
+msgid "Main Menu"
+msgstr ""
+
+#: src/window.rs:89
+msgid "About"
+msgstr ""
+
+#: src/window.rs:90
+msgid "Quit"
+msgstr ""
+
+#: src/window.rs:141
+msgid "Inspector"
+msgstr ""
+
+#: src/window.rs:146
+msgid "Select an item to inspect its details."
+msgstr ""
+
+#: src/window.rs:189
+msgid "Replace this placeholder with your application content."
+msgstr ""

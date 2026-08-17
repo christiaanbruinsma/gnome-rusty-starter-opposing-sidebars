@@ -1,0 +1,81 @@
+# Gnome Rusty Starter Opposing Sidebars - French translation.
+# Copyright (C) 2026 Christiaan Bruinsma
+# This file is distributed under the GPL-3.0-or-later license.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-rusty-starter-opposing-sidebars 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-17 00:00+0000\n"
+"PO-Revision-Date: 2026-08-17 00:00+0000\n"
+"Last-Translator: Christiaan Bruinsma\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/application.rs:46
+msgid "Rust + GTK4 + libadwaita starter with opposing sidebars for GNOME applications."
+msgstr "Starter Rust + GTK4 + libadwaita avec barres latérales opposées pour applications GNOME."
+
+#: src/window.rs:22
+msgid "Screen One"
+msgstr "Écran un"
+
+#: src/window.rs:23
+msgid "Select an item in Screen One to inspect its details."
+msgstr "Sélectionnez un élément dans l'Écran un pour inspecter ses détails."
+
+#: src/window.rs:26
+msgid "Screen Two"
+msgstr "Écran deux"
+
+#: src/window.rs:27
+msgid "Select an item in Screen Two to inspect its details."
+msgstr "Sélectionnez un élément dans l'Écran deux pour inspecter ses détails."
+
+#: src/window.rs:30
+msgid "Screen Three"
+msgstr "Écran trois"
+
+#: src/window.rs:31
+msgid "Select an item in Screen Three to inspect its details."
+msgstr "Sélectionnez un élément dans l'Écran trois pour inspecter ses détails."
+
+#: src/window.rs:42
+msgid "Gnome Rusty Starter"
+msgstr "Gnome Rusty Starter"
+
+#: src/window.rs:53
+msgid "Toggle Left Sidebar"
+msgstr "Afficher/Masquer la barre latérale gauche"
+
+#: src/window.rs:67
+msgid "Toggle Inspector"
+msgstr "Afficher/Masquer l'inspecteur"
+
+#: src/window.rs:73
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: src/window.rs:89
+msgid "About"
+msgstr "À propos"
+
+#: src/window.rs:90
+msgid "Quit"
+msgstr "Quitter"
+
+#: src/window.rs:141
+msgid "Inspector"
+msgstr "Inspecteur"
+
+#: src/window.rs:146
+msgid "Select an item to inspect its details."
+msgstr "Sélectionnez un élément pour inspecter ses détails."
+
+#: src/window.rs:189
+msgid "Replace this placeholder with your application content."
+msgstr "Remplacez cet emplacement par le contenu de votre application."

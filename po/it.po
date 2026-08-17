@@ -1,0 +1,81 @@
+# Gnome Rusty Starter Opposing Sidebars - Italian translation.
+# Copyright (C) 2026 Christiaan Bruinsma
+# This file is distributed under the GPL-3.0-or-later license.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-rusty-starter-opposing-sidebars 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-17 00:00+0000\n"
+"PO-Revision-Date: 2026-08-17 00:00+0000\n"
+"Last-Translator: Christiaan Bruinsma\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/application.rs:46
+msgid "Rust + GTK4 + libadwaita starter with opposing sidebars for GNOME applications."
+msgstr "Starter Rust + GTK4 + libadwaita con barre laterali opposte per applicazioni GNOME."
+
+#: src/window.rs:22
+msgid "Screen One"
+msgstr "Schermata uno"
+
+#: src/window.rs:23
+msgid "Select an item in Screen One to inspect its details."
+msgstr "Seleziona un elemento in Schermata uno per ispezionarne i dettagli."
+
+#: src/window.rs:26
+msgid "Screen Two"
+msgstr "Schermata due"
+
+#: src/window.rs:27
+msgid "Select an item in Screen Two to inspect its details."
+msgstr "Seleziona un elemento in Schermata due per ispezionarne i dettagli."
+
+#: src/window.rs:30
+msgid "Screen Three"
+msgstr "Schermata tre"
+
+#: src/window.rs:31
+msgid "Select an item in Screen Three to inspect its details."
+msgstr "Seleziona un elemento in Schermata tre per ispezionarne i dettagli."
+
+#: src/window.rs:42
+msgid "Gnome Rusty Starter"
+msgstr "Gnome Rusty Starter"
+
+#: src/window.rs:53
+msgid "Toggle Left Sidebar"
+msgstr "Mostra/nascondi barra laterale sinistra"
+
+#: src/window.rs:67
+msgid "Toggle Inspector"
+msgstr "Mostra/nascondi ispettore"
+
+#: src/window.rs:73
+msgid "Main Menu"
+msgstr "Menu principale"
+
+#: src/window.rs:89
+msgid "About"
+msgstr "Informazioni"
+
+#: src/window.rs:90
+msgid "Quit"
+msgstr "Esci"
+
+#: src/window.rs:141
+msgid "Inspector"
+msgstr "Ispettore"
+
+#: src/window.rs:146
+msgid "Select an item to inspect its details."
+msgstr "Seleziona un elemento per ispezionarne i dettagli."
+
+#: src/window.rs:189
+msgid "Replace this placeholder with your application content."
+msgstr "Sostituisci questo segnaposto con il contenuto della tua applicazione."

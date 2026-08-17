@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>@APP_ID@</id>
+  <name>Gnome Rusty Starter</name>
+  <summary>Rust + GTK4 + libadwaita starter with opposing sidebars</summary>
+  <summary xml:lang="nl">Rust + GTK4 + libadwaita-starter met tegenovergestelde zijbalken</summary>
+  <summary xml:lang="de">Rust + GTK4 + libadwaita-Starter mit gegenüberliegenden Seitenleisten</summary>
+  <summary xml:lang="fr">Starter Rust + GTK4 + libadwaita avec barres latérales opposées</summary>
+  <summary xml:lang="es">Starter de Rust + GTK4 + libadwaita con barras laterales opuestas</summary>
+  <summary xml:lang="it">Starter Rust + GTK4 + libadwaita con barre laterali opposte</summary>
+  <summary xml:lang="pt">Starter de Rust + GTK4 + libadwaita com barras laterais opostas</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <url type="homepage">https://github.com/christiaanbruinsma/gnome-rusty-starter-opposing-sidebars</url>
+  <developer id="io.github.christiaanbruinsma">
+    <name>Christiaan Bruinsma</name>
+  </developer>
+  <description>
+    <p>Gnome Rusty Starter Opposing Sidebars is a Rust + GTK4 + libadwaita template for GNOME applications with a left navigation sidebar, a main area, and a right contextual Inspector. The left sidebar acts as a menu for switching between application screens; the main area renders the active screen; the right Inspector shows details for the selected screen or item.</p>
+    <p xml:lang="nl">Gnome Rusty Starter Opposing Sidebars is een Rust + GTK4 + libadwaita-sjabloon voor GNOME-toepassingen met een linkernavigatiezijbalk, een hoofdgebied en een rechter contextuele inspecteur. De linker zijbalk dient als menu om te schakelen tussen toepassingsschermen; het hoofdgebied toont het actieve scherm; de rechter inspecteur toont details voor het geselecteerde scherm of item.</p>
+    <p xml:lang="de">Gnome Rusty Starter Opposing Sidebars ist eine Rust + GTK4 + libadwaita-Vorlage für GNOME-Anwendungen mit einer linken Navigations-Seitenleiste, einem Hauptbereich und einem rechten kontextbezogenen Inspektor. Die linke Seitenleiste dient als Menü zum Wechseln zwischen Anwendungsbildschirmen; der Hauptbereich zeigt den aktiven Bildschirm; der rechte Inspektor zeigt Details zum ausgewählten Bildschirm oder Element.</p>
+    <p xml:lang="fr">Gnome Rusty Starter Opposing Sidebars est un modèle Rust + GTK4 + libadwaita pour les applications GNOME avec une barre latérale de navigation à gauche, une zone principale et un inspecteur contextuel à droite. La barre latérale gauche sert de menu pour basculer entre les écrans de l'application ; la zone principale affiche l'écran actif ; l'inspecteur de droite montre les détails de l'écran ou de l'élément sélectionné.</p>
+    <p xml:lang="es">Gnome Rusty Starter Opposing Sidebars es una plantilla de Rust + GTK4 + libadwaita para aplicaciones GNOME con una barra lateral de navegación izquierda, un área principal y un inspector contextual derecho. La barra lateral izquierda actúa como menú para cambiar entre pantallas de la aplicación; el área principal muestra la pantalla activa; el inspector derecho muestra los detalles de la pantalla o elemento seleccionado.</p>
+    <p xml:lang="it">Gnome Rusty Starter Opposing Sidebars è un modello Rust + GTK4 + libadwaita per applicazioni GNOME con una barra laterale di navigazione a sinistra, un'area principale e un ispettore contestuale a destra. La barra laterale sinistra funge da menu per passare tra le schermate dell'applicazione; l'area principale mostra la schermata attiva; l'ispettore destro mostra i dettagli della schermata o dell'elemento selezionato.</p>
+    <p xml:lang="pt">O Gnome Rusty Starter Opposing Sidebars é um modelo de Rust + GTK4 + libadwaita para aplicações GNOME com uma barra lateral de navegação à esquerda, uma área principal e um inspetor contextual à direita. A barra lateral esquerda serve de menu para alternar entre ecrãs da aplicação; a área principal mostra o ecrã ativo; o inspetor direito mostra os detalhes do ecrã ou item selecionado.</p>
+  </description>
+  <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+  <provides>
+    <binary>gnome-rusty-starter-opposing-sidebars</binary>
+  </provides>
+  <releases>
+    <release version="0.1.0" date="2026-08-17">
+      <description>
+        <p>Initial template release with an opposing-sidebars layout and reusable Rust + GTK4 + libadwaita platform plumbing.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1" />
+</component>
